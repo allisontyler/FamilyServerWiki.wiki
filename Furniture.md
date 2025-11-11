@@ -17,5 +17,11 @@ To get furniture recipes:
 ![Furniture_polydex_tsa](https://github.com/user-attachments/assets/078ef156-7360-408b-9cbc-ab7f29305e38)
 4. Clicking any item in the top inventory will show you the recipe
 
+$${\color{red}\text{Warning: the polydex recipes that use the carpentry table are slightly wrong}}$$
+
+The nails need to come first, then the planks in the middle
+
+<img width="300" height="249" alt="furniture_mod_fix" src="https://github.com/user-attachments/assets/8c2d511f-0053-437e-a729-892af75048ac" />
+
 ### Commands
 **/polydex** -- Opens menu to see crafting recipes
